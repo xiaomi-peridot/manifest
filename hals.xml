@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="xiaomi-peridot"
+           fetch="https://github.com/xiaomi-peridot" />
+
+  <!-- device tree -->
+  <project path="device/xiaomi/peridot" name="device_xiaomi_peridot" revision="bka" remote="xiaomi-peridot" />
+  <project path="vendor/xiaomi/peridot" name="vendor_xiaomi_peridot" revision="bka" remote="xiaomi-peridot" />
+
+  <!-- hardware -->
+  <project path="hardware/xiaomi" name="hardware_xiaomi" revision="bka" remote="xiaomi-peridot" />
+
+  <!-- kernel tree -->
+  <project path="kernel/xiaomi/sm8635" name="kernel_xiaomi_sm8635" revision="bka" remote="xiaomi-peridot" />
+  <project path="kernel/xiaomi/sm8635-devicetrees" name="kernel_xiaomi_sm8635-devicetrees" revision="bka" remote="xiaomi-peridot" />
+  <project path="kernel/xiaomi/sm8635-modules" name="kernel_xiaomi_sm8635-modules" revision="bka" remote="xiaomi-peridot" />
+</manifest>
