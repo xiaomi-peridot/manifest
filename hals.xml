@@ -3,6 +3,9 @@
   <remote name="xiaomi-peridot"
            fetch="https://github.com/xiaomi-peridot" />
 
+  <remote name="codeberg"
+           fetch="https://codeberg.org/ramshell688" />
+
   <!-- device tree -->
   <project path="device/xiaomi/peridot" name="device_xiaomi_peridot" revision="bka" remote="xiaomi-peridot" />
   <project path="vendor/xiaomi/peridot" name="vendor_xiaomi_peridot" revision="bka" remote="xiaomi-peridot" />
@@ -14,4 +17,8 @@
   <project path="kernel/xiaomi/sm8635" name="kernel_xiaomi_sm8635" revision="bka" remote="xiaomi-peridot" />
   <project path="kernel/xiaomi/sm8635-devicetrees" name="kernel_xiaomi_sm8635-devicetrees" revision="bka" remote="xiaomi-peridot" />
   <project path="kernel/xiaomi/sm8635-modules" name="kernel_xiaomi_sm8635-modules" revision="bka" remote="xiaomi-peridot" />
+
+  <!-- miuicamera -->
+  <project path="device/xiaomi/peridot-miuicamera" name="device_xiaomi_peridot-miuicamera" revision="Leica" remote="xiaomi-peridot" />
+  <project path="vendor/xiaomi/peridot-miuicamera" name="vendor_xiaomi_peridot-miuicamera" revision="Leica" remote="codeberg" />
 </manifest>
